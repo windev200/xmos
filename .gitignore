@@ -1,0 +1,5 @@
+# Ignore clangd/clang-tidy compilation database
+compile_commands.json
+
+# Ignore build directory
+build/
